@@ -1,0 +1,214 @@
+canonical_identifier: bkk:krp/KR3eo016/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eo016/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 壽親養老書
+  identifiers:
+    krp: KR3eo016
+  tags:
+    kr-categories: KR3eo
+    tls-dates: dat04370
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eo016.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eo016_000-jc.yaml, hash: 'sha256:d00ef8efe94dcae80a4aaa13745ddf5b066a3329b31772a510cbc793471d4623'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eo016_000-jc.markers.yaml, hash: 'sha256:21887a35026a1b8a03641f6b7ae981d05018e1645ce536bb8fe4b7783451eed0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 397
+  label: 宋興化令陳君直著
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d3.h1s1
+    span:
+    - body
+    - 397
+    - 1225
+  label: 食治養老益氣方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d4.h1s1
+    span:
+    - body
+    - 1225
+    - 1746
+  label: 食治老人眼目方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d5.h1s1
+    span:
+    - body
+    - 1746
+    - 2059
+  label: 食治老人耳聾方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d6.h1s1
+    span:
+    - body
+    - 2059
+    - 2506
+  label: 食治老人五勞七傷諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d7.h1s1
+    span:
+    - body
+    - 2506
+    - 2973
+  label: 食治老人虛損羸瘦諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d8.h1s1
+    span:
+    - body
+    - 2973
+    - 3765
+  label: 食治老人脾胃氣弱方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d9.h1s1
+    span:
+    - body
+    - 3765
+    - 4438
+  label: 食治老人瀉痢諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d10.h1s1
+    span:
+    - body
+    - 4438
+    - 5079
+  label: 食治老人煩渴熱諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d11.h1s1
+    span:
+    - body
+    - 5079
+    - 5678
+  label: 食治老人水氣諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d12.h1s1
+    span:
+    - body
+    - 5678
+    - 6361
+  label: 食治老人喘嗽諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d13.h1s1
+    span:
+    - body
+    - 6361
+    - 7025
+  label: 食治老人腳氣諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d14.h1s1
+    span:
+    - body
+    - 7025
+    - 7586
+  label: 食治老人諸淋方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d15.h1s1
+    span:
+    - body
+    - 7586
+    - 8142
+  label: 食治老人噎塞諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d16.h1s1
+    span:
+    - body
+    - 8142
+    - 8659
+  label: 食治老人冷氣諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d17.h1s1
+    span:
+    - body
+    - 8659
+    - 9191
+  label: 食治老人諸痔方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d18.h1s1
+    span:
+    - body
+    - 9191
+    - 10266
+  label: 食治老人諸風方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d19.h1s1
+    span:
+    - body
+    - 10266
+    - 11606
+  label: 簡妙老人備急方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo016_jc_000-d20.h1s1
+    span:
+    - body
+    - 11606
+    - 11827
+  label: 續添
+  type: section
+  level: 1
+hash: sha256:dcf437e85f8a226673170476bd3cf491b831b247ac0c29761e32f8602aa8b6e3
