@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eo016/v1
 canonical_location: https://kanripo.org/bkk/KR3eo016/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 壽親養老書
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eo016_000.yaml, hash: 'sha256:d00ef8efe94dcae80a4aaa13745ddf5b066a3329b31772a510cbc793471d4623'}
+  - {seq: 0, filename: KR3eo016_000.yaml, hash: 'sha256:46cab9ad9e61dbb8f6bd66e44463c2395c1b0ab550d86e0a6059005139135945'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eo016_000.markers.yaml, hash: 'sha256:b74d952f8bd220de955070c32ef27bf98ba58e83439d8fa858f17a92e12b868f'}
+  - {seq: 0, role: markers, filename: assets/KR3eo016_000.markers.yaml, hash: 'sha256:393918793df5a79a2a517aedcebd51ab32e2faec034e2dba72ea821b6eb7f9a4'}
 table_of_contents:
 - ref:
     seq: 0
@@ -211,4 +211,7 @@ table_of_contents:
   label: 續添
   type: section
   level: 1
-hash: sha256:0dd73d73f9d2348ba4c65937c97d72717b653ba8fa7202235d17125dc24f6aaa
+hash: sha256:d4ad20152dfd06fd8cbe1a2b01982afa2638fc80364276d04ee2d26af58ae6f3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
